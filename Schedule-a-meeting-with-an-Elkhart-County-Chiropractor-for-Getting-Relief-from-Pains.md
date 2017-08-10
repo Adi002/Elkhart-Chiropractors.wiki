@@ -1,0 +1,11 @@
+
+Chiropractors are specialist medical professionals who are adept in dealing with and treating neuro musculoskeletal disorders. To be specific, a chiropractor is essentially concerned with tackling spinal cord afflictions and disorders. However, chiropractors who have been practicing for a long time may also be capable of taking up cases where the patients are suffering from disorders related to the musculoskeletal system.
+
+There are chiropractors who can also treat patients inconvenienced with injuries resulting from participating in athletic sports and patients suffering from arthritis, spondylolysis, and joint pains. No matter whatever treatment options a chiropractor offers, the medic’s sole aim is to heal the body using techniques that work on the muscles and the spinal cord. However, chiropractic is a medical field or discipline that a vast majority of those seeking spine treatment are yet to figure out properly.
+
+Nevertheless, the popularity of chiropractic is rising with every passing day and therefore one can arm himself or herself with sufficient information by researching on the net before scheduling an appointment.  A medic in order to practice as chiropractic in any US state must have the appropriate state license. For instance, to practice as an [Elkhart Country Chiropractic](http://www.elkhartchiropractors.com/), the individual must possess a license from the state of Indiana. 
+
+First and foremost, the individual should have a bachelor’s degree in medicine and surgery. In order to be eligible for employment, that person must have completed undergraduate work tantamount to 90 credits. Apart from completing courses in physics, chemistry, and biology, the internee intending to work as chiropractic in the near future, should do a course in sociology so that he or she is able to socialize appropriately with patients/clients.
+
+Following the completion of undergraduate study, the prospect should apply for studying a 4-year chiropractic program in a college. After successfully completing the study program, the student receives a Doctor of Chiropractic certification. The subsequent step is to appear in the NBCE (National Board of Chiropractic Examiners) test to obtain the license for practicing. 
+
